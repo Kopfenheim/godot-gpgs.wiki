@@ -7,5 +7,5 @@ This Wiki describes the various functions that can be accessed from GDScript for
 * Player Information
 * [Achievements](https://github.com/Kopfenheim/godot-gpgs/wiki/Achievements)
 * [Leaderboards](https://github.com/Kopfenheim/godot-gpgs/wiki/Leaderboards)
-* Saved Games (Snapshots)
+* [Saved Games (Snapshots)](https://github.com/Kopfenheim/godot-gpgs/wiki/Saved-Games-(Snapshots))
 * Real-Time Multiplayer

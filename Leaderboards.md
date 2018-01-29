@@ -17,4 +17,6 @@ Functions which allow you to manipulate the leaderboards functionality of Google
 		* Nothing
 
 # Callbacks
-None
+Uses the third instance ID passed to `init()` through `instanceIDsStr` when initializing the module (i.e. `{id for Leaderboards script}`)
+
+However, there are no callbacks defined for this functionality

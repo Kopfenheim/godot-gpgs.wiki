@@ -21,6 +21,7 @@ Functions and callbacks for signing in the player or signing them out
 		* Nothing
 
 # Callbacks
+Uses the first instance ID passed to `init()` through `instanceIDsStr` when initializing the module (i.e. `{id for player sign in and info script}`)
 * ### _on_play_game_services_sign_in_success(signInType, playerID)
 	Called when the player signs in successfully
 	* `int` signInType : Tells you if the sign in was achieved silently or interactively

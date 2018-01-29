@@ -6,6 +6,6 @@ This Wiki describes the various functions that can be accessed from GDScript for
 * [Device network status](https://github.com/Kopfenheim/godot-gpgs/wiki/Device-Network-Status)
 * Player Information
 * [Achievements](https://github.com/Kopfenheim/godot-gpgs/wiki/Achievements)
-* Leaderboards
+* [Leaderboards](https://github.com/Kopfenheim/godot-gpgs/wiki/Leaderboards)
 * Saved Games (Snapshots)
 * Real-Time Multiplayer

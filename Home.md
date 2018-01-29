@@ -5,7 +5,7 @@ This Wiki describes the various functions that can be accessed from GDScript for
 * [Sign In and Sign Out](https://github.com/Kopfenheim/godot-gpgs/wiki/Sign-In-and-Sign-Out)
 * [Device network status](https://github.com/Kopfenheim/godot-gpgs/wiki/Device-Network-Status)
 * Player Information
-* Achievements
+* [Achievements](https://github.com/Kopfenheim/godot-gpgs/wiki/Achievements)
 * Leaderboards
 * Saved Games (Snapshots)
 * Real-Time Multiplayer

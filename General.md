@@ -1,6 +1,6 @@
 Various general functions that do not require the player to be signed in.
 
-## Functions
+# Functions
 * ### init(String instanceIDsStr, boolean useSavedGames)
 	Initialize the module
 	* **Parameters**
@@ -30,5 +30,5 @@ Various general functions that do not require the player to be signed in.
 	* **Returns**
 		* The string containing the delimiting character
 
-## Callbacks
+# Callbacks
 None

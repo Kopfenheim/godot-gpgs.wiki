@@ -26,4 +26,4 @@ Functions which allow you to manipulate the achievements functionality of Google
 # Callbacks
 Uses the second instance ID passed to `init()` through `instanceIDsStr` when initializing the module (i.e. `{id for Achievement script}`)
 
-No callbacks defined for this functionality
+However, there are no callbacks defined for this functionality

@@ -2,7 +2,7 @@ This Wiki describes the various functions that can be accessed from GDScript for
 
 * [Initialization and Callbacks](https://github.com/Kopfenheim/godot-gpgs/wiki/Initialization-and-Callbacks)
 * [General](https://github.com/Kopfenheim/godot-gpgs/wiki/General)
-* Sign In and Sign Out
+* [Sign In and Sign Out](https://github.com/Kopfenheim/godot-gpgs/wiki/Sign-In-and-Sign-Out)
 * Device network status
 * Player Information
 * Achievements

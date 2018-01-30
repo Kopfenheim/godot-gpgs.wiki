@@ -1,12 +1,12 @@
 To create an object from which the various functions of the module can be called:
-* Godot versions lower than 3.0		
+* Godot 3.0 or above		
 		
 		if Engine.has_singleton("GodotPlayGameServices"):
 			gpgs = Engine.get_singleton("GodotPlayGameServices")
 			gpgs.init(get_instance_id(), true)
 		
 		
-* Godot 3.0 or above
+* Godot versions lower than 3.0
 
 		if(Globals.has_singleton("GodotPlayGameServices")):
 			gpgs = Globals.get_singleton("GodotPlayGameServices")

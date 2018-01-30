@@ -9,3 +9,5 @@ This Wiki describes the various functions that can be accessed from GDScript for
 * [Leaderboards](https://github.com/Kopfenheim/godot-gpgs/wiki/Leaderboards)
 * [Saved Games (Snapshots)](https://github.com/Kopfenheim/godot-gpgs/wiki/Saved-Games-(Snapshots))
 * Real-Time Multiplayer
+
+This is new module and some aspects of the Wiki are still being written and finalized.

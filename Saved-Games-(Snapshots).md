@@ -1,4 +1,6 @@
-Functions and callbacks for saving the player's progress in the game to the cloud. The file is saved to a private section of the player's Google Drive and can only be accessed by the game. This can allow the player to save their game on one device and start playing from where they left off on another supported device.
+Functions and callbacks for saving the player's progress in the game to the cloud. **Make sure to enable Drive API in the Google API Dashboard** 
+
+The file is saved to a private section of the player's Google Drive and can only be accessed by the game. This can allow the player to save their game on one device and start playing from where they left off on another supported device.
 
 # Providing Images for Save Files
 When using the Save Game UI, the `_on_play_game_services_saved_game_ready_to_save` gives you a `suggestedImagePath` where you can save any image as a .png. You can then call the requestWriteSnapshot and pass in this same `suggestedImagePath` to tell the module to load the image from that common location and use it for the save file. 

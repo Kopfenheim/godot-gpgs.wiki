@@ -28,7 +28,7 @@ Various general functions that do not require the player to be signed in.
 	* **Parameters**
 		* None
 	* **Returns**
-		* The string containing the delimiting character
+		* 'String' The delimiting character
 
 # Callbacks
 None

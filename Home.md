@@ -8,7 +8,7 @@ This Wiki describes the various functions that can be accessed from GDScript for
 * [Achievements](https://github.com/Kopfenheim/godot-gpgs/wiki/Achievements)
 * [Leaderboards](https://github.com/Kopfenheim/godot-gpgs/wiki/Leaderboards)
 * [Saved Games (Snapshots)](https://github.com/Kopfenheim/godot-gpgs/wiki/Saved-Games-(Snapshots))
-* Real-Time Multiplayer
+* [Real-Time Multiplayer](https://github.com/Kopfenheim/godot-gpgs/wiki/Real-Time-Multiplayer)
 
 If you are having any issues with the module then you can try debugging using Android ADB's `logcat` in your terminal. You will need to have the Android SDK or Android Studio installed on your computer to use Android ADB. If you have Android Studio installed then you can use the built in `logcat` functionality of Android Studio. But if you dont wanna use Android Studio, then you can `cd` into your computer's directory where `adb` is located and then you can use a command like this:
 

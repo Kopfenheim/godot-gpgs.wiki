@@ -83,12 +83,12 @@ and use it within the callbacks as:
 # Callbacks
 Uses the first instance ID passed to `init()` through `instanceIDsStr` when initializing the module (i.e. `{id for player sign in and info script}`)
 * ### _on_play_game_services_player_icon_requested(playerID, folder, fileName)
-	Called when the player's icon was succesfully loaded and saved to the app's local storage. See the section about "Obtaining the player's profile picture" above for some more info about how to use data within the parameters.
+	Called when the player's icon was successfully loaded and saved to the app's local storage. See the section about "Obtaining the player's profile picture" above for some more info about how to use data within the parameters.
 	* `String` playerID: The unique google ID of currently signed in player for whom the icon was loaded
 	* `String` folder: The subfolder within the `user://` directory of Godot within which the image is located
 	* `String` fileName: The name of the .png image
 * ### _on_play_game_services_player_banner_requested(playerID, folder, fileName)
-	Called when the player's banner was succesfully loaded and saved to the app's local storage. See the section about "Obtaining the player's profile picture" above for some more info about how to use data within the parameters.
+	Called when the player's banner was successfully loaded and saved to the app's local storage. See the section about "Obtaining the player's profile picture" above for some more info about how to use data within the parameters.
 	* `String` playerID: The unique google ID of currently signed in player for whom the icon was loaded
 	* `String` folder: The subfolder within the `user://` directory of Godot within which the image is located
 	* `String` fileName: The name of the .png image

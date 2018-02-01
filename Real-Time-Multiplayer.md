@@ -136,114 +136,114 @@ It is recommended that you also read Google's [Real-Time Multiplayer concepts](h
 Uses the fifth instance ID passed to `init()` through `instanceIDsStr` when initializing the module (i.e. `{id for real-time multiplayer script}`)
 
 ## Room Creation
-*### _on_play_game_services_rtm_room_client_created(success,roomID)
+* ### _on_play_game_services_rtm_room_client_created(success,roomID)
 	Called when the player tries to create a real-time multiplayer room
 	* `boolean` success: `true` if the room was created successully and `false` otherwise
 	* `String` roomID: The room ID for the room that was created
 
-*### _on_play_game_services_rtm_room_client_joined(success,roomID)
+* ### _on_play_game_services_rtm_room_client_joined(success,roomID)
 	Called when the player tries to join a real-time multiplayer room
 	* `boolean` success: `true` if the room was joined successully and `false` otherwise
 	* `String` roomID: The room ID for the room that was joined
 
-*### _on_play_game_services_rtm_room_client_left_room(roomID)
+* ### _on_play_game_services_rtm_room_client_left_room(roomID)
 	Called when the player tries to leave a real-time multiplayer room
 	* `String` roomID: The room ID for the room that the player is leaving
 
-*### _on_play_game_services_rtm_room_all_participants_connected(success,roomID)
+* ### _on_play_game_services_rtm_room_all_participants_connected(success,roomID)
 	Called when the all the participants in a real-time multiplayer room have connected successfully
 	* `boolean` success: `true` if the room was created successully and `false` otherwise
 	* `String` roomID: The room ID for the room in question
 
 
 ## Room Status Updates
-*### _on_play_game_services_rtm_room_status_room_connecting(roomID)
+* ### _on_play_game_services_rtm_room_status_room_connecting(roomID)
 	Called when one or more participants have joined the room and have started the process of establishing peer connections.
 	* `String` roomID: The room ID for the room in question
 
-*### _on_play_game_services_rtm_room_status_auto_matching(roomID)
+* ### _on_play_game_services_rtm_room_status_auto_matching(roomID)
 	Called when the server has started the process of auto-matching within the room (if applicable or needed).
 	* `String` roomID: The room ID for the room in question
 
-*### _on_play_game_services_rtm_room_status_peer_invited_to_room(concatenatedIDs)
+* ### _on_play_game_services_rtm_room_status_peer_invited_to_room(concatenatedIDs)
 	Called when one or more participants are invited to a room.
 	* `String` concatenatedIDs: Has the participant IDs of the participants that were invited to the room. The IDs are separated by the `,` delimiter. To get the delimiter you can also use the module's `getDelimiter()` method.
 
-*### _on_play_game_services_rtm_room_status_peer_declined_invitation(concatenatedIDs)
+* ### _on_play_game_services_rtm_room_status_peer_declined_invitation(concatenatedIDs)
 	Called when one or more participants decline the invitation to a room.
 	* `String` concatenatedIDs: Has the participant IDs of the participants that declined the invitation to the room. The IDs are separated by the `,` delimiter. To get the delimiter you can also use the module's `getDelimiter()` method.
 
-*### _on_play_game_services_rtm_room_status_peer_joined(concatenatedIDs)
+* ### _on_play_game_services_rtm_room_status_peer_joined(concatenatedIDs)
 	Called when one or more peer participants join a room.
 	* `String` concatenatedIDs: Has the participant IDs of the participants that have joined the room. The IDs are separated by the `,` delimiter. To get the delimiter you can also use the module's `getDelimiter()` method.
 
-*### _on_play_game_services_rtm_room_status_peer_left(concatenatedIDs)
+* ### _on_play_game_services_rtm_room_status_peer_left(concatenatedIDs)
 	Called when one or more peer participant leave a room.
 	* `String` concatenatedIDs: Has the participant IDs of the participants that left the room. The IDs are separated by the `,` delimiter. To get the delimiter you can also use the module's `getDelimiter()` method.
 
-*### _on_play_game_services_rtm_room_status_connected_to_room(roomID,myParticipantID)
+* ### _on_play_game_services_rtm_room_status_connected_to_room(roomID,myParticipantID)
 	Called when the client is connected to the connected set in a room. It is only called after the reqquired number of players have joined the room
 	* `String` roomID: The room ID for the room in question
 	* `String` myParticipantID: The participant ID of the currently signed in player within the room. This is different from the player ID and varies from match to match
 
-*### _on_play_game_services_rtm_room_status_disconnected_from_room(roomID)
+* ### _on_play_game_services_rtm_room_status_disconnected_from_room(roomID)
 	Called when the client is disconnected from the connected set in a room.
 	* `String` roomID: The room ID for the room in question
 
-*### _on_play_game_services_rtm_room_status_peers_connected(concatenatedIDs)
+* ### _on_play_game_services_rtm_room_status_peers_connected(concatenatedIDs)
 	Called when one or more peer participants are connected to a room.
 	* `String` concatenatedIDs: Has the participant IDs of the participants that have connected to the room. The IDs are separated by the `,` delimiter. To get the delimiter you can also use the module's `getDelimiter()` method.
 
-*### _on_play_game_services_rtm_room_status_peers_disconnected(concatenatedIDs)
+* ### _on_play_game_services_rtm_room_status_peers_disconnected(concatenatedIDs)
 	Called when one or more peer participants are disconnected from a room.
 	* `String` concatenatedIDs: Has the participant IDs of the participants that have disconnected from the room. The IDs are separated by the `,` delimiter. To get the delimiter you can also use the module's `getDelimiter()` method.
 
-*### _on_play_game_services_rtm_room_status_p2p_connected(participantID)
+* ### _on_play_game_services_rtm_room_status_p2p_connected(participantID)
 	Called when the client is successfully connected to a peer participant. This is called at around the same time as the `_on_play_game_services_rtm_room_status_peers_connected` callback. But, this callback is called for one single participant at a time. So, if you use this callback then you wouldn't have to deal with the concated IDs of the other callback
 	* `String` participantID: The participant ID for the participant that has connected to the room
 
-*### _on_play_game_services_rtm_room_status_p2p_disconnected(participantID)
+* ### _on_play_game_services_rtm_room_status_p2p_disconnected(participantID)
 	Called when the client get disconnected from a peer participant. This is called at around the same time as the `_on_play_game_services_rtm_room_status_peers_disconnected` callback. But, this callback is called for one single participant at a time. So, if you use this callback then you wouldn't have to deal with the concated IDs of the other callback
 	* `String` participantID: The participant ID for the participant that has disconnected from the room
 
 ## Invitations
-*### _on_play_game_services_rtm_invitation_received(invitationID)
+* ### _on_play_game_services_rtm_invitation_received(invitationID)
 	Called when the currently signed in player has been invited by some other player to play a real-time multiplayer match
 	* `String` invitationID: The invitation ID that you need to know in order to join that multiplayer room represented by the invitation
 
-*### _on_play_game_services_rtm_invitation_ui_invitation_accepted(invitationID)
+* ### _on_play_game_services_rtm_invitation_ui_invitation_accepted(invitationID)
 	Called when the currently signed in player accepts an invitation that they might have received from another player. You should call `rtmJoinInvitation` within the callback and let the player join the multiplayer room.
 	* `String` invitationID: The invitation ID that you need to know in order to join that multiplayer room represented by the invitation
 
 ## Waiting Room UI
-*### _on_play_game_services_rtm_waiting_room_ui_finished()
+* ### _on_play_game_services_rtm_waiting_room_ui_finished()
 	Called when the waiting room UI has finished waiting and has found that all the required participants have joined the room
 
-*### _on_play_game_services_rtm_waiting_room_ui_closed()
-	Called when the currently signed in player decides to close the waiting room UI. Depending on your game, you can interpret this as the player trying to leave the room. So, you can call the `rtmLeaveRoom()` to leave the room.
+* ### _on_play_game_services_rtm_waiting_room_ui_closed()
+	Called when the currently signed in player decides to close the waiting room UI. Depending on your game, you can interpret this as the player trying to leave the room. You can call the `rtmLeaveRoom()` to leave the room.
 
-*### _on_play_game_services_rtm_waiting_room_ui_left_room()
+* ### _on_play_game_services_rtm_waiting_room_ui_left_room()
 	Called when the currently signed in player explicitly decides to leave the room within the UI. The player is disconnected from the room internally so you don't have to worry about doing that.
 
 ## Data Sending and Receiving
-*### _on_play_game_services_rtm_reliable_message_sent(recipientId,tokenID)
+* ### _on_play_game_services_rtm_reliable_message_sent(recipientId,tokenID)
 	Called when a reliable message is sent by your device to another participant.
 	* `String` recipientId: The participant ID that the message was sent to
 	* `String` tokenID: The unique token for the message that you can keep track of within your game script. You can create an array of these token IDs in this callback and then remove a token ID from the array once it is confirmed to have been received by the recipient.
 
-*### _on_play_game_services_rtm_reliable_message_confirmed(recipientId,tokenID)
+* ### _on_play_game_services_rtm_reliable_message_confirmed(recipientId,tokenID)
 	Called when a reliable message that you sent has been received by the other participant.
 	* `String` recipientId: The participant ID of the participant who is confirmed to have recieved the message
 	* `String` tokenID: The unique token for the message that you can keep track of within your game script. If you were storing these token IDs as the data was being sent then you can remove a token ID from that list in this callback.
 
-*### _on_play_game_services_rtm_message_received(senderId,data,isReliable)
+* ### _on_play_game_services_rtm_message_received(senderId,data,isReliable)
 	Called when the currently signed in player receives a message from another player 
 	* `String` senderId: The participant ID of the participant in the room who sent the message
 	* `String` data: The data within the message
 	* `boolean` isReliable: If `true`, the message was sent reliably by the sender and `false` if it was sent unreliably
 
 ## Others
-*### _on_play_game_services_rtm_participant_icon_requested(participantID,folder,fileName)
+* ### _on_play_game_services_rtm_participant_icon_requested(participantID,folder,fileName)
 	Called when the participant's icon was successfully loaded and saved to the app's local storage. See the section about "Obtaining the player's profile picture" in the [Player Information](https://github.com/Kopfenheim/godot-gpgs/wiki/Player-Information) page for some more info about how to use data provided by this callback.
 	* `String` participantID: The unique participant ID of the participant for whom the icon was loaded
 	* `String` folder: The subfolder within the `user://` directory of Godot within which the image is located
